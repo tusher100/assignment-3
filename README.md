@@ -79,7 +79,7 @@ Attributes:
 ---
 
 ## ERD
-![EventHive ERD](erd.png)
+<img width="2358" height="712" alt="erd drawio (2)" src="https://github.com/user-attachments/assets/28207eea-c3b4-4070-9ae2-389d39237a60" />
 
 [EventHive ERD (interactive view)](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=erd.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1dSC-zWGSdat_I4okFyP98Qh3A321ZkWb%26export%3Ddownload)
 
